@@ -44,13 +44,13 @@ Vercel automatically deploys this build to the live environment.
 
 👨‍👩‍👧 Parent Side
 
-Sleep Dashboard – Visualizes sleep trends and patterns.
+Sleep Dashboard – Visualises sleep trends and patterns.
 
 Meal Planning – Suggests meals based on age, weight, and gender.
 
 Educational Content – Provides articles on meditation and healthy sleep habits.
 
-🧒 Children Side
+🧒 Children's Side
 
 Bedtime Routines – Interactive bedtime stories, soothing sounds, and mini meditations.
 
@@ -62,6 +62,8 @@ Outdoor Activities – Recommends nearby parks and playgrounds for active, healt
 🛠️ Tech Stack
 
 Frontend: Vue 3, Bootstrap 5, Vite
+
+DISCLAIMER: This website is a product of my teammates and me from my final year of Industry experience at Monash. The credit goes to all of them, as it also goes to me for building this product. All rights to the project are transferred to Monash University at the end of the year; therefore, this website is a clone of the final submission. Here's the link to the project document and all the contributors: https://eportfolio.monash.edu/view/view.php?t=d5d8dee8fc7e7725fe4b
 
 Deployment: Vercel
 
